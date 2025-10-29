@@ -11,4 +11,10 @@ uv sync
 uv run multi.py
 
 ```
-```
+
+You can check the jobs running via the spark UI `localhost:4040` by default for the main session object
+
+> [!NOTE]
+> In case of submitting multiple spark jobs to a single cluster (or session) I recommend using `ThreadPoolExecutor` instead.
+
+
